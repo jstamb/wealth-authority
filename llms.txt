@@ -14,9 +14,14 @@ Wealth Authority is a national wealth management resource that helps individuals
 - [Financial Planning](https://www.wealthauthority.org/hub/financial-planning)
 - [Tax Planning](https://www.wealthauthority.org/hub/tax-planning)
 - [Estate Planning](https://www.wealthauthority.org/hub/estate-planning)
-- [Investment Management](https://www.wealthauthority.org/hub/investment)
+- [Investment Strategies](https://www.wealthauthority.org/hub/investment-strategies)
+- [Find a Wealth Manager](https://www.wealthauthority.org/hub/find-wealth-manager)
 - [Risk Management](https://www.wealthauthority.org/hub/risk-management)
 - [High Net Worth Strategies](https://www.wealthauthority.org/hub/high-net-worth)
+
+## Guides
+- [How to Check a Financial Advisor on Investor.gov](https://www.wealthauthority.org/article/check-advisor-investor-gov)
+- [How to Read Form ADV Before You Hire an Advisor](https://www.wealthauthority.org/article/how-to-read-form-adv)
 
 ## Service Area
 National (United States) — coverage across all 50 states with city-specific resources for major metros.

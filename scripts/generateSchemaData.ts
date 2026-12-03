@@ -9,6 +9,7 @@ import { INVESTMENT_ARTICLES } from '../data/investmentArticles';
 import { HIGHNETWORTH_ARTICLES } from '../data/highNetWorthArticles';
 import { RISKMANAGEMENT_ARTICLES } from '../data/riskManagementArticles';
 import { CITY_ARTICLES } from '../data/cityArticles';
+import { ADVISOR_CHECK_ARTICLES } from '../data/advisorCheckArticles';
 import { TopicHub, Article, City, FAQItem } from '../types';
 import { HUBS, CITIES, MOCK_ARTICLES } from '../constants';
 import { HOMEPAGE_CONTENT } from '../data/homepage';
@@ -32,6 +33,7 @@ const ALL_ARTICLES: Article[] = [
   ...HIGHNETWORTH_ARTICLES,
   ...RISKMANAGEMENT_ARTICLES,
   ...CITY_ARTICLES,
+  ...ADVISOR_CHECK_ARTICLES,
 ];
 
 interface RouteMeta {
@@ -78,6 +80,21 @@ function buildRouteMeta(): Record<string, RouteMeta> {
       canonical: `${BASE_URL}/city/${city.slug}`,
     };
   }
+  meta['/find-advisor'] = {
+    title: 'Find a Fiduciary Financial Advisor | Wealth Authority',
+    description: 'Answer a few questions and get matched with up to 3 vetted fiduciary wealth managers. The match is free.',
+    canonical: `${BASE_URL}/find-advisor`,
+  };
+  meta['/strategies'] = {
+    title: 'Wealth Management Strategies | Wealth Authority',
+    description: 'Browse expert guides on retirement, taxes, estate planning, investments, and how to find a fiduciary advisor.',
+    canonical: `${BASE_URL}/strategies`,
+  };
+  meta['/cities'] = {
+    title: 'Wealth Management by City | Wealth Authority',
+    description: 'Find fiduciary wealth managers by city. Compare local tax rules, cost of living, and advisor resources.',
+    canonical: `${BASE_URL}/cities`,
+  };
   return meta;
 }
 
@@ -219,6 +236,56 @@ function generateCitySchema(city: City): string {
   return schemas.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n');
 }
 
+function priorityFor(route: string): string {
+  if (route === '/') return '1.0';
+  if (route === '/find-advisor' || route.startsWith('/hub/')) return '0.9';
+  if (route === '/strategies' || route === '/cities' || route.startsWith('/city/')) return '0.8';
+  return '0.7';
+}
+
+function changefreqFor(route: string): string {
+  if (route === '/' || route.startsWith('/hub/')) return 'weekly';
+  return 'monthly';
+}
+
+// Sitemap lists only routes the app can serve. lastmod is omitted on purpose:
+// a single stamped date on every URL is not a content-change date, and Google
+// ignores lastmod when it is not accurate.
+function buildSitemap(meta: Record<string, RouteMeta>): string {
+  const routes = Object.keys(meta).sort((a, b) => {
+    if (a === '/') return -1;
+    if (b === '/') return 1;
+    return a.localeCompare(b);
+  });
+  const urls = routes.map((route) => {
+    const loc = route === '/' ? `${BASE_URL}/` : `${BASE_URL}${route}`;
+    return `  <url>
+    <loc>${loc}</loc>
+    <changefreq>${changefreqFor(route)}</changefreq>
+    <priority>${priorityFor(route)}</priority>
+  </url>`;
+  });
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.join('\n')}
+</urlset>
+`;
+}
+
+function writeSitemap(xml: string) {
+  const targets = [
+    path.join(__dirname, '../sitemap.xml'),
+    path.join(__dirname, '../public/sitemap.xml'),
+    path.join(__dirname, '../dist/sitemap.xml'),
+  ];
+  for (const target of targets) {
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.writeFileSync(target, xml);
+  }
+  const urlCount = (xml.match(/<loc>/g) || []).length;
+  console.log(`Sitemap written with ${urlCount} URLs (no lastmod)`);
+}
+
 function main() {
   const schemaData: SchemaData = {
     hubs: {},
@@ -245,6 +312,7 @@ function main() {
   // Write to dist folder
   const outputPath = path.join(__dirname, '../dist/schema-data.json');
   fs.writeFileSync(outputPath, JSON.stringify(schemaData, null, 2));
+  writeSitemap(buildSitemap(schemaData.meta));
   console.log(`Schema data written to ${outputPath}`);
   console.log(`  - ${Object.keys(schemaData.hubs).length} hub pages`);
   console.log(`  - ${Object.keys(schemaData.articles).length} article pages`);

@@ -86,6 +86,32 @@ function injectSchema(html, schema) {
   return html.replace('</head>', `${schema}\n</head>`);
 }
 
+function normalizeRoute(url) {
+  if (!url || url === '/') return '/';
+  return url.replace(/\/+$/, '') || '/';
+}
+
+function isKnownRoute(url) {
+  const meta = schemaData.meta || {};
+  if (Object.keys(meta).length === 0) return true;
+  return Boolean(meta[normalizeRoute(url)]);
+}
+
+const NOT_FOUND_HTML = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page not found | Wealth Authority</title>
+  <meta name="robots" content="noindex" />
+</head>
+<body>
+  <h1>Page not found</h1>
+  <p>That URL is not on Wealth Authority.</p>
+  <p><a href="/">Go to the homepage</a></p>
+</body>
+</html>`;
+
 const MIME_TYPES = {
   '.html': 'text/html',
   '.js': 'text/javascript',
@@ -147,6 +173,16 @@ const server = http.createServer((req, res) => {
       if (ext && ext.match(/\.(png|jpg|jpeg|gif|svg|css|js|ico|json|xml|txt|woff|woff2)$/)) {
         res.writeHead(404);
         res.end('Not Found');
+        return;
+      }
+
+      // Unknown HTML routes must not 200 as a copy of the homepage.
+      if (!isKnownRoute(safeUrl)) {
+        res.writeHead(404, {
+          'Content-Type': 'text/html; charset=utf-8',
+          'X-Robots-Tag': 'noindex',
+        });
+        res.end(NOT_FOUND_HTML);
         return;
       }
 
