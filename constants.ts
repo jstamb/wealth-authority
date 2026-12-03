@@ -9,6 +9,7 @@ import { INVESTMENT_ARTICLES } from './data/investmentArticles';
 import { HIGHNETWORTH_ARTICLES } from './data/highNetWorthArticles';
 import { RISKMANAGEMENT_ARTICLES } from './data/riskManagementArticles';
 import { CITY_ARTICLES } from './data/cityArticles';
+import { ADVISOR_CHECK_ARTICLES } from './data/advisorCheckArticles';
 
 // Synced data from Obsidian (takes priority over hardcoded)
 import { SYNCED_HUBS } from './data/hubs';
@@ -614,5 +615,6 @@ export const MOCK_ARTICLES: Article[] = [
   ...INVESTMENT_ARTICLES,
   ...HIGHNETWORTH_ARTICLES,
   ...RISKMANAGEMENT_ARTICLES,
-  ...CITY_ARTICLES
+  ...CITY_ARTICLES,
+  ...ADVISOR_CHECK_ARTICLES
 ];

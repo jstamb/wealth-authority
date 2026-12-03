@@ -1,8 +1,15 @@
 import React from 'react';
 import LeadForm from '../components/LeadForm';
 import { Shield, CheckCircle } from 'lucide-react';
+import { useSEO } from '../components/useSEO';
 
 const FindAdvisor: React.FC = () => {
+  useSEO({
+    title: 'Find a Fiduciary Financial Advisor | Wealth Authority',
+    description: 'Answer a few questions and get matched with up to 3 vetted fiduciary wealth managers. The match is free.',
+    canonical: 'https://www.wealthauthority.org/find-advisor',
+  });
+
   return (
     <div className="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8 flex flex-col items-center">
       <div className="max-w-4xl w-full">

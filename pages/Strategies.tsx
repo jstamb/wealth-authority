@@ -2,8 +2,15 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { HUBS } from '../constants';
 import { ArrowRight, BookOpen } from 'lucide-react';
+import { useSEO } from '../components/useSEO';
 
 const Strategies: React.FC = () => {
+  useSEO({
+    title: 'Wealth Management Strategies | Wealth Authority',
+    description: 'Browse expert guides on retirement, taxes, estate planning, investments, and how to find a fiduciary advisor.',
+    canonical: 'https://www.wealthauthority.org/strategies',
+  });
+
   return (
     <div className="min-h-screen bg-white">
       <div className="bg-emerald-950 text-white py-20">
