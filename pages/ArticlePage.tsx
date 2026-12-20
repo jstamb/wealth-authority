@@ -1,5 +1,5 @@
 import React from 'react';
-import { useParams, Navigate, Link } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { MOCK_ARTICLES, HUBS } from '../constants';
 import { CheckCircle, AlertTriangle, Plus, Minus, ArrowRight } from 'lucide-react';
 import LeadForm from '../components/LeadForm';
@@ -23,7 +23,13 @@ const ArticlePage: React.FC = () => {
   });
 
   if (!article) {
-    return <Navigate to="/" replace />;
+    return (
+      <div className="pt-24 pb-20 text-center px-4">
+        <h1 className="text-3xl font-serif font-bold text-emerald-950">Page not found</h1>
+        <p className="mt-4 text-gray-600">That guide is not on this site.</p>
+        <Link to="/" className="inline-block mt-6 text-emerald-700 underline">Back to home</Link>
+      </div>
+    );
   }
 
   const displayHub = HUBS.find(h => h.id === article.hubId);

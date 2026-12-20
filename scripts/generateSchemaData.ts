@@ -9,6 +9,7 @@ import { INVESTMENT_ARTICLES } from '../data/investmentArticles';
 import { HIGHNETWORTH_ARTICLES } from '../data/highNetWorthArticles';
 import { RISKMANAGEMENT_ARTICLES } from '../data/riskManagementArticles';
 import { CITY_ARTICLES } from '../data/cityArticles';
+import { SEO_OVERNIGHT_ARTICLES } from '../data/seoArticles20261220';
 import { TopicHub, Article, City, FAQItem } from '../types';
 import { HUBS, CITIES, MOCK_ARTICLES } from '../constants';
 import { HOMEPAGE_CONTENT } from '../data/homepage';
@@ -23,6 +24,7 @@ const BASE_URL = 'https://www.wealthauthority.org';
 
 // Combine all articles
 const ALL_ARTICLES: Article[] = [
+  ...SEO_OVERNIGHT_ARTICLES,
   ...RETIREMENT_ARTICLES,
   ...FINANCIALPLANNING_ARTICLES,
   ...FINDADVISOR_ARTICLES,
@@ -57,17 +59,34 @@ function buildRouteMeta(): Record<string, RouteMeta> {
     description: HOMEPAGE_CONTENT.metaDescription || '',
     canonical: `${BASE_URL}/`,
   };
+  meta['/find-advisor'] = {
+    title: 'Find a Fiduciary Financial Advisor | Wealth Authority',
+    description: 'Get matched with up to 3 vetted fiduciary wealth managers. No cost to you. Compare fees, credentials, and fit before you hire.',
+    canonical: `${BASE_URL}/find-advisor`,
+  };
+  meta['/strategies'] = {
+    title: 'Wealth Management Strategies | Wealth Authority',
+    description: 'Guides on retirement, tax planning, estate planning, investments, risk, and high-net-worth strategy from Wealth Authority.',
+    canonical: `${BASE_URL}/strategies`,
+  };
+  meta['/cities'] = {
+    title: 'Wealth Management by City | Wealth Authority',
+    description: 'Find fiduciary wealth managers who know the tax rules, housing costs, and planning issues in your city.',
+    canonical: `${BASE_URL}/cities`,
+  };
   for (const article of MOCK_ARTICLES) {
-    meta[`/article/${article.slug}`] = {
+    const key = `/article/${article.slug}`;
+    if (meta[key]) continue;
+    meta[key] = {
       title: `${article.title} | Wealth Authority`,
-      description: article.metaDescription || article.excerpt || '',
+      description: (article.metaDescription || article.excerpt || '').slice(0, 160),
       canonical: `${BASE_URL}/article/${article.slug}`,
     };
   }
   for (const hub of HUBS) {
     meta[`/hub/${hub.slug}`] = {
       title: `${hub.title} | Wealth Authority`,
-      description: hub.description || '',
+      description: (hub.description || '').slice(0, 160),
       canonical: `${BASE_URL}/hub/${hub.slug}`,
     };
   }
@@ -234,6 +253,7 @@ function main() {
 
   // Generate article schemas
   for (const article of ALL_ARTICLES) {
+    if (schemaData.articles[article.slug]) continue;
     schemaData.articles[article.slug] = generateArticleSchema(article);
   }
 

@@ -4,7 +4,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-austin-002',
     title: 'Tax Planning in Austin: Texas No-Income-Tax Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-austin',
     hubId: 'austin',
     type: 'spoke',
     excerpt: 'Comprehensive tax planning strategies for Austin residents including Texas\'s zero income tax, property tax management, and tech equity optimization.',
@@ -451,7 +451,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-austin-004',
     title: 'Investment Strategies in Austin: Texas Tax-Free Portfolio Management',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-austin',
     hubId: 'austin',
     type: 'spoke',
     excerpt: 'Investment strategies tailored for Austin residents including tax-free investing, tech equity management, and Texas-specific portfolio optimization.',
@@ -870,7 +870,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-austin-003',
     title: 'Estate Planning in Austin: Texas Trust and Probate Strategies',
-    slug: 'estate-planning',
+    slug: 'estate-planning-austin',
     hubId: 'austin',
     type: 'spoke',
     excerpt: 'Comprehensive estate planning strategies for Austin residents including Texas\'s no-estate-tax advantage, community property rules, and probate procedures.',
@@ -1264,7 +1264,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-austin-005',
     title: 'High Net Worth Wealth Management in Austin: Texas Tax Strategies',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-austin',
     hubId: 'austin',
     type: 'spoke',
     excerpt: 'Specialized wealth management strategies for high net worth Austin residents including tech equity optimization, tax planning, and family office services.',
@@ -1670,7 +1670,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-austin-001',
     title: 'Retirement Planning in Austin: Texas Tax-Free Retirement Strategies',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-austin',
     hubId: 'austin',
     type: 'spoke',
     excerpt: 'Expert retirement planning strategies for Austin residents including Texas\'s no-income-tax advantage, cost of living considerations, and tech wealth optimization.',
@@ -2179,7 +2179,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-seattle-002',
     title: 'Tax Planning for Seattle Residents: Washington State Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-seattle',
     hubId: 'seattle',
     type: 'spoke',
     excerpt: 'Expert tax planning strategies for Seattle and Washington residents including capital gains tax management, estate tax planning, and tech industry wealth optimization.',
@@ -2578,7 +2578,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-seattle-004',
     title: 'Investment Strategies for Seattle Professionals: Expert Guide',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-seattle',
     hubId: 'seattle',
     type: 'spoke',
     excerpt: 'Smart investment strategies for Seattle and Washington residents including tech industry considerations, capital gains tax planning, and building wealth in the Pacific Northwest.',
@@ -3101,7 +3101,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-seattle-003',
     title: 'Estate Planning in Seattle: Washington State Complete Guide',
-    slug: 'estate-planning',
+    slug: 'estate-planning-seattle',
     hubId: 'seattle',
     type: 'spoke',
     excerpt: 'Essential estate planning strategies for Seattle and Washington residents including estate tax planning, trusts, and protecting family wealth in the Pacific Northwest.',
@@ -3606,7 +3606,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-seattle-005',
     title: 'High Net Worth Services in Seattle: Washington Wealth Management Guide',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-seattle',
     hubId: 'seattle',
     type: 'spoke',
     excerpt: 'Comprehensive guide to high net worth services in Seattle including tech industry wealth management, estate tax planning, and family office services in the Pacific Northwest.',
@@ -4284,7 +4284,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-seattle-001',
     title: 'Retirement Planning in Seattle: Washington State Expert Guide',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-seattle',
     hubId: 'seattle',
     type: 'spoke',
     excerpt: 'Comprehensive retirement planning strategies for Seattle residents including Washington tax advantages, tech industry planning, and building retirement security in the Pacific Northwest.',
@@ -4706,7 +4706,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-chicago-002',
     title: 'Tax Planning for Chicago Residents: Illinois Tax Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-chicago',
     hubId: 'chicago',
     type: 'spoke',
     excerpt: 'Expert tax planning strategies for Chicago and Illinois residents including retirement income benefits, property tax management, and wealth building approaches.',
@@ -5197,7 +5197,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-chicago-004',
     title: 'Investment Strategies for Chicago Professionals: Expert Guide',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-chicago',
     hubId: 'chicago',
     type: 'spoke',
     excerpt: 'Smart investment strategies for Chicago and Illinois residents including tax-efficient investing, retirement planning, and building wealth in the Midwest.',
@@ -5662,7 +5662,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-chicago-003',
     title: 'Estate Planning in Illinois: Chicago Resident\'s Complete Guide',
-    slug: 'estate-planning',
+    slug: 'estate-planning-chicago',
     hubId: 'chicago',
     type: 'spoke',
     excerpt: 'Essential estate planning strategies for Chicago and Illinois residents including the Illinois estate tax, trusts, and protecting family wealth in the Prairie State.',
@@ -6107,7 +6107,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-chicago-005',
     title: 'High Net Worth Services in Chicago: Midwest Wealth Management Guide',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-chicago',
     hubId: 'chicago',
     type: 'spoke',
     excerpt: 'Comprehensive guide to high net worth services in Chicago including private banking, family offices, Illinois estate tax planning, and wealth preservation strategies.',
@@ -6737,7 +6737,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-chicago-001',
     title: 'Retirement Planning in Chicago: Illinois Expert Guide',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-chicago',
     hubId: 'chicago',
     type: 'spoke',
     excerpt: 'Comprehensive retirement planning strategies for Chicago residents including Illinois tax considerations, pension planning, and Midwest cost of living advantages.',
@@ -7182,7 +7182,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-la-002',
     title: 'Tax Planning for Los Angeles Residents: California Tax Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-los-angeles',
     hubId: 'la',
     type: 'spoke',
     excerpt: 'Expert tax planning strategies for Los Angeles residents including California income tax optimization, Prop 13 planning, and entertainment industry tax considerations.',
@@ -7727,7 +7727,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-la-004',
     title: 'Investment Strategies for LA Professionals: Tax-Efficient Wealth Building',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-los-angeles',
     hubId: 'la',
     type: 'spoke',
     excerpt: 'Expert investment strategies for Los Angeles professionals including tax-efficient investing, entertainment industry considerations, and managing California\'s high tax burden.',
@@ -8242,7 +8242,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-la-003',
     title: 'Estate Planning in California: Los Angeles Resident\'s Guide',
-    slug: 'estate-planning',
+    slug: 'estate-planning-los-angeles',
     hubId: 'la',
     type: 'spoke',
     excerpt: 'Complete guide to estate planning for Los Angeles residents including California trusts, probate avoidance, property transfers, and protecting your family.',
@@ -8714,7 +8714,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-la-005',
     title: 'High Net Worth Services in Los Angeles: Private Wealth Guide',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-los-angeles',
     hubId: 'la',
     type: 'spoke',
     excerpt: 'Comprehensive guide to high net worth services in Los Angeles including private banking, family offices, entertainment industry wealth management, and tax planning.',
@@ -9364,7 +9364,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-la-001',
     title: 'Los Angeles Retirement Planning & Investment Strategies: Expert Guide',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-los-angeles',
     hubId: 'la',
     type: 'spoke',
     excerpt: 'Los Angeles retirement investment strategies and planning guide. Expert advice on California taxes, high cost of living, entertainment industry planning, and LA-specific retirement challenges.',
@@ -9885,7 +9885,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-phoenix-002',
     title: 'Tax Planning in Phoenix: Arizona Tax Strategies for High Earners',
-    slug: 'tax-planning',
+    slug: 'tax-planning-phoenix',
     hubId: 'phoenix',
     type: 'spoke',
     excerpt: 'Comprehensive tax planning strategies for Phoenix residents including Arizona\'s flat tax, no estate tax, and strategic relocation benefits.',
@@ -10204,7 +10204,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-phoenix-004',
     title: 'Investment Strategies in Phoenix: Arizona-Optimized Portfolio Management',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-phoenix',
     hubId: 'phoenix',
     type: 'spoke',
     excerpt: 'Investment strategies tailored for Phoenix residents including tax-efficient investing, Arizona real estate opportunities, and regional economic considerations.',
@@ -10596,7 +10596,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-phoenix-003',
     title: 'Estate Planning in Phoenix: Arizona Trust and Estate Strategies',
-    slug: 'estate-planning',
+    slug: 'estate-planning-phoenix',
     hubId: 'phoenix',
     type: 'spoke',
     excerpt: 'Comprehensive estate planning strategies for Phoenix residents including Arizona\'s no-estate-tax advantage, community property considerations, and wealth transfer.',
@@ -10907,7 +10907,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-phoenix-005',
     title: 'High Net Worth Wealth Management in Phoenix: Arizona Strategies',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-phoenix',
     hubId: 'phoenix',
     type: 'spoke',
     excerpt: 'Specialized wealth management strategies for high net worth Phoenix residents including tax optimization, estate planning, and multi-generational wealth transfer.',
@@ -11318,7 +11318,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-phoenix-001',
     title: 'Retirement Planning in Phoenix: Strategies for Arizona Residents',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-phoenix',
     hubId: 'phoenix',
     type: 'spoke',
     excerpt: 'Expert retirement planning strategies for Phoenix residents including tax advantages, cost of living benefits, and Arizona-specific retirement considerations.',
@@ -11642,7 +11642,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-houston-002',
     title: 'Tax Planning for Houston Residents: Texas Tax Advantage Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-houston',
     hubId: 'houston',
     type: 'spoke',
     excerpt: 'Expert tax planning strategies for Houston and Texas residents including maximizing no-state-income-tax advantages, property tax management, and wealth building.',
@@ -12148,7 +12148,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-houston-004',
     title: 'Investment Strategies for Houston Professionals: Expert Guide',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-houston',
     hubId: 'houston',
     type: 'spoke',
     excerpt: 'Smart investment strategies for Houston and Texas residents including energy industry considerations, tax-efficient investing, and building wealth in the Lone Star State.',
@@ -12594,7 +12594,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-houston-003',
     title: 'Estate Planning in Texas: Houston Resident\'s Complete Guide',
-    slug: 'estate-planning',
+    slug: 'estate-planning-houston',
     hubId: 'houston',
     type: 'spoke',
     excerpt: 'Essential estate planning strategies for Houston and Texas residents including probate avoidance, trusts, and protecting family wealth in the Lone Star State.',
@@ -13052,7 +13052,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-houston-005',
     title: 'High Net Worth Services in Houston: Texas Wealth Management Guide',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-houston',
     hubId: 'houston',
     type: 'spoke',
     excerpt: 'Comprehensive guide to high net worth services in Houston including energy industry wealth management, family offices, and leveraging Texas tax advantages.',
@@ -13691,7 +13691,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-houston-001',
     title: 'Retirement Planning in Houston: Texas Expert Guide',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-houston',
     hubId: 'houston',
     type: 'spoke',
     excerpt: 'Comprehensive retirement planning strategies for Houston residents including Texas tax advantages, energy industry planning, and building retirement security without state income tax.',
@@ -14178,7 +14178,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-boston-002',
     title: 'Tax Planning in Boston: Massachusetts Millionaire Tax Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-boston',
     hubId: 'boston',
     type: 'spoke',
     excerpt: 'Comprehensive tax planning strategies for Boston residents including millionaire surtax planning, estate tax mitigation, and investment tax optimization.',
@@ -14614,7 +14614,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-boston-004',
     title: 'Investment Strategies in Boston: Massachusetts Tax-Optimized Portfolios',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-boston',
     hubId: 'boston',
     type: 'spoke',
     excerpt: 'Investment strategies tailored for Boston residents including short-term capital gains avoidance, municipal bond allocation, and millionaire surtax planning.',
@@ -14988,7 +14988,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-boston-003',
     title: 'Estate Planning in Boston: Massachusetts Trust and Probate Strategies',
-    slug: 'estate-planning',
+    slug: 'estate-planning-boston',
     hubId: 'boston',
     type: 'spoke',
     excerpt: 'Comprehensive estate planning strategies for Boston residents including Massachusetts estate tax planning, trust strategies, and probate procedures.',
@@ -15391,7 +15391,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-boston-005',
     title: 'High Net Worth Wealth Management in Boston: Massachusetts Strategies',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-boston',
     hubId: 'boston',
     type: 'spoke',
     excerpt: 'Specialized wealth management strategies for high net worth Boston residents including millionaire surtax planning, estate tax mitigation, and family office services.',
@@ -15889,7 +15889,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-boston-001',
     title: 'Retirement Planning in Boston: Massachusetts Retirement Strategies',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-boston',
     hubId: 'boston',
     type: 'spoke',
     excerpt: 'Expert retirement planning strategies for Boston residents including Massachusetts tax considerations, millionaire surtax planning, and healthcare advantages.',
@@ -16389,7 +16389,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-dallas-002',
     title: 'Tax Planning for Dallas Residents: Texas Tax Advantage Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-dallas',
     hubId: 'dallas',
     type: 'spoke',
     excerpt: 'Expert tax planning strategies for Dallas and Texas residents including maximizing no-state-income-tax advantages, property tax management, and wealth building in DFW.',
@@ -16896,7 +16896,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-dallas-004',
     title: 'Investment Strategies for Dallas Professionals: Expert Guide',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-dallas',
     hubId: 'dallas',
     type: 'spoke',
     excerpt: 'Smart investment strategies for Dallas and Texas residents including corporate executive considerations, tax-efficient investing, and building wealth in DFW.',
@@ -17347,7 +17347,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-dallas-003',
     title: 'Estate Planning in Texas: Dallas Resident\'s Complete Guide',
-    slug: 'estate-planning',
+    slug: 'estate-planning-dallas',
     hubId: 'dallas',
     type: 'spoke',
     excerpt: 'Essential estate planning strategies for Dallas and Texas residents including probate avoidance, trusts, and protecting family wealth in the Lone Star State.',
@@ -17805,7 +17805,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-dallas-005',
     title: 'High Net Worth Services in Dallas: Texas Wealth Management Guide',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-dallas',
     hubId: 'dallas',
     type: 'spoke',
     excerpt: 'Comprehensive guide to high net worth services in Dallas including corporate executive wealth management, family offices, and leveraging Texas tax advantages.',
@@ -18450,7 +18450,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-dallas-001',
     title: 'Retirement Planning in Dallas: Texas Expert Guide',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-dallas',
     hubId: 'dallas',
     type: 'spoke',
     excerpt: 'Comprehensive retirement planning strategies for Dallas residents including Texas tax advantages, corporate retirement benefits, and building retirement security in DFW.',
@@ -18963,7 +18963,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sandiego-002',
     title: 'Tax Planning in San Diego: California Tax Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-san-diego',
     hubId: 'sandiego',
     type: 'spoke',
     excerpt: 'Comprehensive tax planning strategies for San Diego residents including California\'s high taxes, Prop 13 benefits, and cross-border considerations.',
@@ -19406,7 +19406,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sandiego-004',
     title: 'Investment Strategies in San Diego: California Tax-Efficient Portfolios',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-san-diego',
     hubId: 'sandiego',
     type: 'spoke',
     excerpt: 'Investment strategies tailored for San Diego residents including high state tax considerations, municipal bond allocation, and military TSP optimization.',
@@ -19788,7 +19788,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sandiego-003',
     title: 'Estate Planning in San Diego: California Trust and Probate Strategies',
-    slug: 'estate-planning',
+    slug: 'estate-planning-san-diego',
     hubId: 'sandiego',
     type: 'spoke',
     excerpt: 'Comprehensive estate planning strategies for San Diego residents including California\'s community property rules, trust planning, and probate avoidance.',
@@ -20185,7 +20185,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sandiego-005',
     title: 'High Net Worth Wealth Management in San Diego: California Strategies',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-san-diego',
     hubId: 'sandiego',
     type: 'spoke',
     excerpt: 'Specialized wealth management strategies for high net worth San Diego residents including California tax optimization, real estate planning, and lifestyle considerations.',
@@ -20563,7 +20563,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sandiego-001',
     title: 'Retirement Planning in San Diego: California Retirement Strategies',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-san-diego',
     hubId: 'sandiego',
     type: 'spoke',
     excerpt: 'Expert retirement planning strategies for San Diego residents including California tax considerations, military retirement benefits, and coastal lifestyle planning.',
@@ -21041,7 +21041,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-denver-002',
     title: 'Tax Planning in Denver: Colorado Tax Strategies for High Earners',
-    slug: 'tax-planning',
+    slug: 'tax-planning-denver',
     hubId: 'denver',
     type: 'spoke',
     excerpt: 'Comprehensive tax planning strategies for Denver residents including Colorado\'s flat tax, retirement income exclusions, and strategic tax optimization.',
@@ -21420,7 +21420,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-denver-004',
     title: 'Investment Strategies in Denver: Colorado-Focused Portfolio Management',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-denver',
     hubId: 'denver',
     type: 'spoke',
     excerpt: 'Investment strategies tailored for Denver residents including tax-efficient investing, Colorado real estate opportunities, and Rocky Mountain economy considerations.',
@@ -21944,7 +21944,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-denver-003',
     title: 'Estate Planning in Denver: Colorado Trust and Probate Strategies',
-    slug: 'estate-planning',
+    slug: 'estate-planning-denver',
     hubId: 'denver',
     type: 'spoke',
     excerpt: 'Comprehensive estate planning strategies for Denver residents including Colorado probate laws, trust planning, and unique homestead considerations.',
@@ -22337,7 +22337,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-denver-005',
     title: 'High Net Worth Wealth Management in Denver: Colorado Strategies',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-denver',
     hubId: 'denver',
     type: 'spoke',
     excerpt: 'Specialized wealth management strategies for high net worth Denver residents including tax optimization, mountain property planning, and Colorado lifestyle considerations.',
@@ -22813,7 +22813,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-denver-001',
     title: 'Retirement Planning in Denver: Colorado Retirement Strategies',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-denver',
     hubId: 'denver',
     type: 'spoke',
     excerpt: 'Expert retirement planning strategies for Denver residents including Colorado tax considerations, outdoor lifestyle planning, and mountain state retirement.',
@@ -23218,7 +23218,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-philadelphia-002',
     title: 'Tax Planning in Philadelphia: Pennsylvania Tax Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-philadelphia',
     hubId: 'philly',
     type: 'spoke',
     excerpt: 'Comprehensive tax planning strategies for Philadelphia residents including Pennsylvania\'s flat tax, retirement income exemption, and city wage tax optimization.',
@@ -23597,7 +23597,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-philadelphia-004',
     title: 'Investment Strategies in Philadelphia: Pennsylvania Tax-Efficient Portfolios',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-philadelphia',
     hubId: 'philly',
     type: 'spoke',
     excerpt: 'Investment strategies tailored for Philadelphia residents including Pennsylvania\'s low tax rate, retirement account optimization, and regional investment opportunities.',
@@ -24003,7 +24003,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-philadelphia-003',
     title: 'Estate Planning in Philadelphia: Pennsylvania Inheritance Tax Strategies',
-    slug: 'estate-planning',
+    slug: 'estate-planning-philadelphia',
     hubId: 'philly',
     type: 'spoke',
     excerpt: 'Comprehensive estate planning strategies for Philadelphia residents including Pennsylvania\'s unique inheritance tax, trust planning, and probate procedures.',
@@ -24365,7 +24365,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-philadelphia-005',
     title: 'High Net Worth Wealth Management in Philadelphia: Pennsylvania Strategies',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-philadelphia',
     hubId: 'philly',
     type: 'spoke',
     excerpt: 'Specialized wealth management strategies for high net worth Philadelphia residents including inheritance tax planning, wealth transfer strategies, and philanthropic opportunities.',
@@ -24801,7 +24801,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-philadelphia-001',
     title: 'Retirement Planning in Philadelphia: Pennsylvania Tax-Free Retirement Income',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-philadelphia',
     hubId: 'philly',
     type: 'spoke',
     excerpt: 'Expert retirement planning strategies for Philadelphia residents including Pennsylvania\'s tax-free retirement income, city wage tax considerations, and healthcare options.',
@@ -25342,7 +25342,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-miami-002',
     title: 'Tax Planning in Miami: Florida No Income Tax Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-miami',
     hubId: 'miami',
     type: 'spoke',
     excerpt: 'Comprehensive tax planning strategies for Miami residents including Florida\'s no income tax advantage, residency establishment, and international tax considerations.',
@@ -25666,7 +25666,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-miami-004',
     title: 'Investment Strategies in Miami: Florida-Optimized Portfolio Management',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-miami',
     hubId: 'miami',
     type: 'spoke',
     excerpt: 'Investment strategies tailored for Miami residents including tax-efficient investing, real estate opportunities, and international portfolio considerations.',
@@ -26094,7 +26094,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-miami-003',
     title: 'Estate Planning in Miami: Florida Trust and Probate Strategies',
-    slug: 'estate-planning',
+    slug: 'estate-planning-miami',
     hubId: 'miami',
     type: 'spoke',
     excerpt: 'Comprehensive estate planning strategies for Miami residents including Florida\'s no-estate-tax advantage, homestead protection, and international considerations.',
@@ -26453,7 +26453,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-miami-005',
     title: 'High Net Worth Wealth Management in Miami: Florida Strategies',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-miami',
     hubId: 'miami',
     type: 'spoke',
     excerpt: 'Specialized wealth management strategies for high net worth Miami residents including tax optimization, international planning, and luxury lifestyle considerations.',
@@ -26849,7 +26849,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-miami-001',
     title: 'Retirement Planning in Miami: Florida Tax-Free Retirement Strategies',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-miami',
     hubId: 'miami',
     type: 'spoke',
     excerpt: 'Expert retirement planning strategies for Miami residents including Florida\'s no income tax advantage, international considerations, and coastal retirement planning.',
@@ -27251,7 +27251,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sf-002',
     title: 'Tax Planning for Bay Area Residents: Silicon Valley Tax Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-san-francisco',
     hubId: 'sf',
     type: 'spoke',
     excerpt: 'Expert tax planning strategies for San Francisco and Bay Area residents including tech equity taxation, California income tax optimization, and startup tax planning.',
@@ -27742,7 +27742,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sf-004',
     title: 'Investment Strategies for Bay Area Tech Professionals',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-san-francisco',
     hubId: 'sf',
     type: 'spoke',
     excerpt: 'Expert investment strategies for San Francisco and Silicon Valley professionals including tech equity management, tax-efficient investing, and diversification strategies.',
@@ -28231,7 +28231,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sf-003',
     title: 'Estate Planning in San Francisco: Bay Area Guide to Protecting Wealth',
-    slug: 'estate-planning',
+    slug: 'estate-planning-san-francisco',
     hubId: 'sf',
     type: 'spoke',
     excerpt: 'Complete estate planning guide for San Francisco and Bay Area residents including trusts, tech equity planning, Prop 13 considerations, and California-specific strategies.',
@@ -28737,7 +28737,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sf-005',
     title: 'High Net Worth Services in San Francisco: Silicon Valley Wealth Guide',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-san-francisco',
     hubId: 'sf',
     type: 'spoke',
     excerpt: 'Comprehensive guide to high net worth services in San Francisco and Silicon Valley including tech wealth management, family offices, and tax planning strategies.',
@@ -29422,7 +29422,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sf-001',
     title: 'Bay Area Retirement Planning: San Francisco & Silicon Valley Expert Guide',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-san-francisco',
     hubId: 'sf',
     type: 'spoke',
     excerpt: 'Comprehensive Bay Area retirement planning strategies for San Francisco and Silicon Valley residents including tech equity planning, California taxes, FIRE strategies, and high cost of living considerations.',
@@ -29925,7 +29925,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sanjose-002',
     title: 'Tax Planning in San Jose: Silicon Valley Equity Tax Strategies',
-    slug: 'tax-planning',
+    slug: 'tax-planning-san-jose',
     hubId: 'sanjose',
     type: 'spoke',
     excerpt: 'Comprehensive tax planning strategies for San Jose and Silicon Valley residents including RSU taxation, stock option planning, and California tax optimization.',
@@ -30289,7 +30289,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sanjose-004',
     title: 'Investment Strategies in San Jose: Silicon Valley Portfolio Management',
-    slug: 'investment-strategies',
+    slug: 'investment-strategies-san-jose',
     hubId: 'sanjose',
     type: 'spoke',
     excerpt: 'Investment strategies for San Jose and Silicon Valley residents including concentrated stock management, tech equity diversification, and California tax optimization.',
@@ -30659,7 +30659,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sanjose-003',
     title: 'Estate Planning in San Jose: Silicon Valley Trust and Equity Strategies',
-    slug: 'estate-planning',
+    slug: 'estate-planning-san-jose',
     hubId: 'sanjose',
     type: 'spoke',
     excerpt: 'Comprehensive estate planning strategies for San Jose and Silicon Valley residents including tech equity planning, trust strategies, and California probate avoidance.',
@@ -31070,7 +31070,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sanjose-005',
     title: 'High Net Worth Wealth Management in San Jose: Silicon Valley Strategies',
-    slug: 'high-net-worth',
+    slug: 'high-net-worth-san-jose',
     hubId: 'sanjose',
     type: 'spoke',
     excerpt: 'Specialized wealth management strategies for high net worth Silicon Valley residents including tech equity optimization, IPO planning, and family office services.',
@@ -31461,7 +31461,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-sanjose-001',
     title: 'Retirement Planning in San Jose: Silicon Valley Tech Wealth Strategies',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-san-jose',
     hubId: 'sanjose',
     type: 'spoke',
     excerpt: 'Expert retirement planning strategies for San Jose and Silicon Valley residents including tech equity optimization, high cost of living planning, and California tax considerations.',
@@ -33860,7 +33860,7 @@ export const CITY_ARTICLES: Article[] = [
   {
     id: 'city-nyc-001',
     title: 'Retirement Planning in NYC: Strategies for New York Professionals',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-nyc',
     hubId: 'nyc',
     type: 'spoke',
     excerpt: 'Expert retirement planning strategies for NYC residents including high cost of living considerations, state tax planning, and city-specific retirement challenges.',
@@ -34356,9 +34356,9 @@ export const CITY_ARTICLES: Article[] = [
     bottomLine: 'Retirement planning in NYC requires higher savings targets, sophisticated tax planning, and careful consideration of where you\'ll live in retirement. The combination of high costs and high taxes makes every planning decision more consequential. Work with advisors who understand NYC\'s unique challenges—the complexity rewards professional guidance. Whether you choose to stay in the city you love or relocate for tax savings, make the decision based on complete financial analysis and personal priorities, not just the headline tax rate. --- *Learn more about [[NYC Wealth Management]], [[Retirement Planning]], and [[NYC Tax Planning]] in our comprehensive guides.*'
   },
   {
-    id: 'city-nyc-001',
+    id: 'city-nyc-001-b',
     title: 'Retirement Planning in NYC: What New Yorkers Need to Know',
-    slug: 'retirement-planning',
+    slug: 'retirement-planning-nyc-guide',
     hubId: 'nyc',
     type: 'spoke',
     excerpt: 'Retirement planning strategies for NYC residents. Learn how to account for high costs, NY taxes, and local considerations in your retirement plan.',

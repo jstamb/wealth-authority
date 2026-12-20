@@ -103,9 +103,56 @@ const MIME_TYPES = {
   '.woff2': 'font/woff2'
 };
 
+// Ghost URLs from the old sitemap. Send equity to the page that already resolves.
+const REDIRECTS = {
+  '/city/new-york-city': '/city/nyc',
+  '/article/tax-planning-nyc': '/article/tax-planning',
+  '/article/estate-planning-nyc': '/article/estate-planning',
+  '/article/investment-strategies-nyc': '/article/investment-strategies',
+  '/article/high-net-worth-nyc': '/article/high-net-worth',
+  '/article/retirement-planning-portland': '/article/retirement-planning',
+};
+
+const STATIC_ROUTES = new Set(['/', '/find-advisor', '/strategies', '/cities']);
+
+function schemaReady() {
+  return schemaData && schemaData.articles && Object.keys(schemaData.articles).length > 0;
+}
+
+function isKnownRoute(routePath) {
+  if (STATIC_ROUTES.has(routePath)) return true;
+  if (schemaData.meta && schemaData.meta[routePath]) return true;
+  const hub = routePath.match(/^\/hub\/([^/]+)$/);
+  if (hub && schemaData.hubs && schemaData.hubs[hub[1]]) return true;
+  const article = routePath.match(/^\/article\/([^/]+)$/);
+  if (article && schemaData.articles && schemaData.articles[article[1]]) return true;
+  const city = routePath.match(/^\/city\/([^/]+)$/);
+  if (city && schemaData.cities && schemaData.cities[city[1]]) return true;
+  return false;
+}
+
+function sendNotFound(res) {
+  const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found | Wealth Authority</title><meta name="robots" content="noindex, nofollow"></head><body><h1>Page not found</h1><p>That page is not on Wealth Authority.</p><p><a href="/">Go to the home page</a></p></body></html>`;
+  res.writeHead(404, {
+    'Content-Type': 'text/html; charset=utf-8',
+    'X-Robots-Tag': 'noindex, nofollow',
+  });
+  res.end(html);
+}
+
 const server = http.createServer((req, res) => {
   // Remove query strings and prevent directory traversal
   const safeUrl = path.normalize(req.url.split('?')[0]).replace(/^(\.\.[\/\\])+/, '');
+  const routePath = safeUrl.length > 1 ? safeUrl.replace(/\/+$/, '') : safeUrl;
+
+  if (REDIRECTS[routePath]) {
+    res.writeHead(301, {
+      Location: REDIRECTS[routePath],
+      'Cache-Control': 'public, max-age=86400',
+    });
+    res.end();
+    return;
+  }
 
   // SEO files - serve from dist
   if (safeUrl === '/sitemap.xml') {
@@ -150,15 +197,20 @@ const server = http.createServer((req, res) => {
         return;
       }
 
-      // Otherwise, serve index.html for SPA routing with schema injection
+      // Otherwise, serve index.html for a known route. Unknown HTML routes
+      // must not return 200 with the homepage canonical.
+      if (schemaReady() && !isKnownRoute(routePath)) {
+        sendNotFound(res);
+        return;
+      }
+
       fs.readFile(path.join(STATIC_DIR, 'index.html'), 'utf-8', (err2, content) => {
         if (err2) {
           res.writeHead(500);
           res.end('Server Error loading index.html');
         } else {
-          // Inject schema for this URL
-          const schema = getSchemaForUrl(safeUrl);
-          const html = injectSchema(injectMeta(content, getMetaForUrl(safeUrl)), schema);
+          const schema = getSchemaForUrl(routePath);
+          const html = injectSchema(injectMeta(content, getMetaForUrl(routePath)), schema);
           res.writeHead(200, { 'Content-Type': 'text/html' });
           res.end(html);
         }
