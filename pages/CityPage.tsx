@@ -1,5 +1,5 @@
 import React from 'react';
-import { useParams, Navigate, Link } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { CITIES, HUBS, MOCK_ARTICLES } from '../constants';
 import LeadForm from '../components/LeadForm';
 import Breadcrumb from '../components/Breadcrumb';
@@ -20,7 +20,13 @@ const CityPage: React.FC = () => {
   });
 
   if (!city) {
-    return <Navigate to="/" replace />;
+    return (
+      <div className="pt-24 pb-20 text-center px-4">
+        <h1 className="text-3xl font-serif font-bold text-emerald-950">Page not found</h1>
+        <p className="mt-4 text-gray-600">That city page is not on this site.</p>
+        <Link to="/cities" className="inline-block mt-6 text-emerald-700 underline">Browse cities</Link>
+      </div>
+    );
   }
 
   // Filter articles that are specific to this city

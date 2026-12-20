@@ -2,8 +2,14 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { CITIES } from '../constants';
 import { MapPin, ArrowRight } from 'lucide-react';
+import { useSEO } from '../components/useSEO';
 
 const CityDirectory: React.FC = () => {
+  useSEO({
+    title: 'Wealth Management by City | Wealth Authority',
+    description: 'Find fiduciary wealth managers who know the tax rules, housing costs, and planning issues in your city.',
+    canonical: 'https://www.wealthauthority.org/cities',
+  });
   return (
     <div className="min-h-screen bg-white">
       <div className="bg-emerald-950 text-white py-20">

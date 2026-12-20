@@ -9,6 +9,7 @@ import { INVESTMENT_ARTICLES } from './data/investmentArticles';
 import { HIGHNETWORTH_ARTICLES } from './data/highNetWorthArticles';
 import { RISKMANAGEMENT_ARTICLES } from './data/riskManagementArticles';
 import { CITY_ARTICLES } from './data/cityArticles';
+import { SEO_OVERNIGHT_ARTICLES } from './data/seoArticles20261220';
 
 // Synced data from Obsidian (takes priority over hardcoded)
 import { SYNCED_HUBS } from './data/hubs';
@@ -606,6 +607,7 @@ export const CITIES: City[] = mergeById(HARDCODED_CITIES, SYNCED_CITIES);
 
 // Combined articles from all sources
 export const MOCK_ARTICLES: Article[] = [
+  ...SEO_OVERNIGHT_ARTICLES,
   ...RETIREMENT_ARTICLES,
   ...FINANCIALPLANNING_ARTICLES,
   ...FINDADVISOR_ARTICLES,

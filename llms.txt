@@ -14,9 +14,13 @@ Wealth Authority is a national wealth management resource that helps individuals
 - [Financial Planning](https://www.wealthauthority.org/hub/financial-planning)
 - [Tax Planning](https://www.wealthauthority.org/hub/tax-planning)
 - [Estate Planning](https://www.wealthauthority.org/hub/estate-planning)
-- [Investment Management](https://www.wealthauthority.org/hub/investment)
+- [Investment Management](https://www.wealthauthority.org/hub/investment-strategies)
 - [Risk Management](https://www.wealthauthority.org/hub/risk-management)
 - [High Net Worth Strategies](https://www.wealthauthority.org/hub/high-net-worth)
+
+## Guides
+- [2027 retirement contribution limits](https://www.wealthauthority.org/article/2027-retirement-contribution-limits): IRS 401(k), IRA, and catch-up figures for 2027.
+- [Social Security COLA 2027](https://www.wealthauthority.org/article/social-security-cola-2027): The 3.6% benefit increase and the 2027 earnings-test limits.
 
 ## Service Area
 National (United States) — coverage across all 50 states with city-specific resources for major metros.

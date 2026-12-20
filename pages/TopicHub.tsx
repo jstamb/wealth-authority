@@ -1,5 +1,5 @@
 import React from 'react';
-import { useParams, Navigate, Link } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { HUBS, MOCK_ARTICLES } from '../constants';
 import { ArrowRight, Quote, Plus, Minus, Clock, CheckCircle } from 'lucide-react';
 import LeadForm from '../components/LeadForm';
@@ -15,12 +15,18 @@ const TopicHub: React.FC = () => {
 
   useSEO({
     title: hub ? `${hub.title} | Wealth Authority` : 'Wealth Authority',
-    description: hub ? hub.description : undefined,
+    description: hub ? hub.description.slice(0, 160) : undefined,
     canonical: hub ? `https://www.wealthauthority.org/hub/${hub.slug}` : '',
   });
 
   if (!hub) {
-    return <Navigate to="/" replace />;
+    return (
+      <div className="pt-24 pb-20 text-center px-4">
+        <h1 className="text-3xl font-serif font-bold text-emerald-950">Page not found</h1>
+        <p className="mt-4 text-gray-600">That topic is not on this site.</p>
+        <Link to="/strategies" className="inline-block mt-6 text-emerald-700 underline">Browse strategies</Link>
+      </div>
+    );
   }
 
   const articles = MOCK_ARTICLES.filter(a => a.hubId === hub.id);
