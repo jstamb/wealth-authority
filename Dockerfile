@@ -24,7 +24,6 @@ WORKDIR /app
 COPY --from=builder /app/dist ./dist
 COPY --from=builder /app/server.js ./
 COPY --from=builder /app/robots.txt ./dist/
-COPY --from=builder /app/sitemap.xml ./dist/
 
 # Cloud Run sets PORT environment variable
 ENV PORT=8080

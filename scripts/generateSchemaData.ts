@@ -1,3 +1,4 @@
+import { directoryMeta } from '../data/directoryMeta';
 import { SYNCED_HUBS } from '../data/hubs';
 import { SYNCED_CITIES } from '../data/cityHubs';
 import { RETIREMENT_ARTICLES } from '../data/retirementArticles';
@@ -51,7 +52,7 @@ interface SchemaData {
 }
 
 function buildRouteMeta(): Record<string, RouteMeta> {
-  const meta: Record<string, RouteMeta> = {};
+  const meta: Record<string, RouteMeta> = { ...directoryMeta };
   meta['/'] = {
     title: HOMEPAGE_CONTENT.metaTitle || 'Wealth Authority | Find Top Fiduciary Wealth Managers',
     description: HOMEPAGE_CONTENT.metaDescription || '',

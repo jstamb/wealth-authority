@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && npm run generate-schema",
+    "build": "vite build && npm run generate-schema && node scripts/generate-sitemap.js",
     "generate-schema": "tsx scripts/generateSchemaData.ts",
     "start": "node server.js"
   },

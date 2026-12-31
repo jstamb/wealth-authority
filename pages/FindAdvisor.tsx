@@ -1,8 +1,12 @@
 import React from 'react';
+import { useSEO } from '../components/useSEO';
+import { directoryMeta } from '../data/directoryMeta';
 import LeadForm from '../components/LeadForm';
 import { Shield, CheckCircle } from 'lucide-react';
 
 const FindAdvisor: React.FC = () => {
+  useSEO(directoryMeta['/find-advisor']);
+
   return (
     <div className="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8 flex flex-col items-center">
       <div className="max-w-4xl w-full">

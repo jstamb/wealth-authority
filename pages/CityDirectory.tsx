@@ -1,9 +1,13 @@
 import React from 'react';
+import { useSEO } from '../components/useSEO';
+import { directoryMeta } from '../data/directoryMeta';
 import { Link } from 'react-router-dom';
 import { CITIES } from '../constants';
 import { MapPin, ArrowRight } from 'lucide-react';
 
 const CityDirectory: React.FC = () => {
+  useSEO(directoryMeta['/cities']);
+
   return (
     <div className="min-h-screen bg-white">
       <div className="bg-emerald-950 text-white py-20">

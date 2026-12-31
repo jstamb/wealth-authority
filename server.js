@@ -107,6 +107,13 @@ const server = http.createServer((req, res) => {
   // Remove query strings and prevent directory traversal
   const safeUrl = path.normalize(req.url.split('?')[0]).replace(/^(\.\.[\/\\])+/, '');
 
+  // Old sitemap alias. Preserve query parameters and use the published city slug.
+  if (/^\/city\/new-york-city\/?$/.test(safeUrl) && (req.method === 'GET' || req.method === 'HEAD')) {
+    const query = req.url.includes('?') ? req.url.slice(req.url.indexOf('?')) : '';
+    res.writeHead(301, { Location: '/city/nyc' + query });
+    return res.end();
+  }
+
   // SEO files - serve from dist
   if (safeUrl === '/sitemap.xml') {
     const sitemapPath = path.join(STATIC_DIR, 'sitemap.xml');
