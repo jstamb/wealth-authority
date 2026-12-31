@@ -42,6 +42,18 @@ try {
   const old = await fetch(base + '/city/new-york-city/?a=1&b=2', { redirect: 'manual' });
   assert.equal(old.status, 301);
   assert.equal(old.headers.get('location'), '/city/nyc?a=1&b=2');
+  for (const path of ['/missing-route/', '/city/not-in-the-directory', '/hub/not-published',
+    '/article/not-published?ref=guide', '/city/nyc/extra', '/missing.html']) {
+    const page = await fetch(base + path, { redirect: 'manual' });
+    assert.equal(page.status, 404, path);
+    assert.equal(page.headers.get('x-robots-tag'), 'noindex');
+    const html = await page.text();
+    assert.match(html, /<h1>Page not found<\/h1>/);
+    assert.doesNotMatch(html, /rel="canonical"|application\/ld\+json/);
+    assert.equal((await fetch(base + path, { method: 'HEAD' })).status, 404);
+  }
+  assert.equal((await fetch(base + '/city/nyc/?from=directory')).status, 200);
+  assert.equal((await fetch(base + '/missing.jpg')).status, 404);
   console.log(`Verified ${urls.length} server-rendered canonicals and the former New York URL.`);
 } finally {
   app.kill();

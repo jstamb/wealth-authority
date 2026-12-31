@@ -157,7 +157,37 @@ const server = http.createServer((req, res) => {
         return;
       }
 
-      // Otherwise, serve index.html for SPA routing with schema injection
+      // Only the route catalog can render a published SPA page. Returning
+      // index.html for a typo would advertise the homepage as its canonical.
+      const meta = getMetaForUrl(safeUrl);
+      if (!meta) {
+        // A missing build artifact is a service fault, not a mass removal.
+        const ready = Boolean(schemaData.meta?.['/']);
+        res.writeHead(ready ? 404 : 503, {
+          'Content-Type': 'text/html; charset=utf-8',
+          'Cache-Control': 'no-store',
+          'X-Robots-Tag': 'noindex',
+        });
+        return res.end(ready ? `<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found | Wealth Authority</title>
+<style>
+  body{margin:0;background:#f8fafc;color:#162b45;font:1.1rem/1.6 system-ui,sans-serif}
+  main{max-width:38rem;padding:clamp(1.2rem,6vw,4rem);margin:8vh auto}
+  h1{font:700 clamp(2.2rem,6vw,3.3rem)/1.1 Georgia,serif;margin:.7em 0}
+  a{color:#15596a;text-underline-offset:4px}
+  nav{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:2rem}
+</style></head>
+<body><main><a href="/">Wealth Authority</a>
+<h1>Page not found</h1>
+<p>The address may have changed. Browse the city directory or explore a planning topic.</p>
+<nav aria-label="Find a page"><a href="/cities">Find a city</a>
+<a href="/strategies">Explore strategies</a><a href="/find-advisor">Find an advisor</a></nav>
+</main></body></html>` : 'Temporarily unavailable');
+      }
+
+      // Serve index.html for a published SPA route with schema injection
       fs.readFile(path.join(STATIC_DIR, 'index.html'), 'utf-8', (err2, content) => {
         if (err2) {
           res.writeHead(500);
@@ -165,7 +195,7 @@ const server = http.createServer((req, res) => {
         } else {
           // Inject schema for this URL
           const schema = getSchemaForUrl(safeUrl);
-          const html = injectSchema(injectMeta(content, getMetaForUrl(safeUrl)), schema);
+          const html = injectSchema(injectMeta(content, meta), schema);
           res.writeHead(200, { 'Content-Type': 'text/html' });
           res.end(html);
         }
